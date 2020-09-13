@@ -1,4 +1,4 @@
-## theHarvester
+# theHarvester
 
 **theHarvester is used to gain some basic passive recon on a website domain using different types of sources**
 
@@ -16,7 +16,7 @@ Make sure the H is capitalized!
 [theHarvester Kali Page](https://tools.kali.org/information-gathering/theharvester)
 
 
-## Netcraft
+# Netcraft
 
 **Netcraft is a passive recon tool to get information about what types of technology websites are running**
 
@@ -28,7 +28,7 @@ Make sure the H is capitalized!
 Check out the Site Technology tab for info on Client-Side scripting frameworks, mobile technologies, content management, etc.
 
 
-## metagoofil
+# metagoofil
 
 **metagoofil is a passive recon tool used to extract files from a website, such as pdfs and html files**
 
