@@ -19,11 +19,11 @@ This specific example runs an nmap Syn scan using Aggressive (T4) speed, checkin
 
 `-sV`: Searches for services running on the host
 
-`-O`: Enables Operating System guesses
+`-O`: Enables Operating System discovery
 
-    `osscan-limit`: Limits the amount of osscan probing
+  `osscan-limit`: Limits the amount of Operating System probing
 
-    `max-os-tries`: Specifies the number of times to try guessing the OS
+  `max-os-tries`: Specifies the number of times to try guessing the OS
 
 `-iL`: Lets you specify a file to read hosts from rather than typing them all out
 
