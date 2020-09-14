@@ -43,3 +43,21 @@ Make sure to set the `osscan-limit` flag and `max-os-tries` to 3 when doing OS d
 
 [Nmap Switches Cheatsheet](https://www.stationx.net/nmap-cheat-sheet/)
 
+# fping
+
+**fping is a simple active recon tool used to discover hosts by ICMP ping**
+
+### Usage
+fping [options] [targets]
+
+example: `fping -g 192.168.4.240/28`
+
+This pings all hosts on the 192.168.4.240/28 network
+
+### Tips / Issues
+This tool is very basic, and may not discover all hosts because it is only doing ICMP discovery, and that may be blocked
+
+Remember to use the `-g` switch when providing a network to ping
+
+### Useful Links
+[fping man page](https://linux.die.net/man/8/fping)
