@@ -41,5 +41,5 @@ Example: `sudo metagoofil -d uvm.edu -t pdf -l 10 -o metagoo_out`
 Make sure to limit results to about 10, in order to not trigger intrusion detection
 
 ### Useful Links
-[metagoofil command syntax](https://tools.kali.org/information-gathering/metagoofil)
+[metagoofil Kali page](https://tools.kali.org/information-gathering/metagoofil)
 
