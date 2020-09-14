@@ -6,6 +6,7 @@
 nmap [switches] <address/network>
 
 example: `sudo nmap -T4 -sS -p T:80 -iL /home/student/Desktop/Hosts`
+
 This specific example runs an nmap Syn scan using Aggressive (T4) speed, checking only for the 80/tcp port to be open, using the list of hosts found in /home/student/Desktop/Hosts
 
 ### Helpful Switches
@@ -41,3 +42,4 @@ Make sure to set the `osscan-limit` flag and `max-os-tries` to 3 when doing OS d
 [Nmap Kali Page](https://tools.kali.org/information-gathering/nmap)
 
 [Nmap Switches Cheatsheet](https://www.stationx.net/nmap-cheat-sheet/)
+
