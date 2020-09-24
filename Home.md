@@ -10,6 +10,17 @@ Covers: theHarvester, Netcraft, metagoofil
 
 Covers: Nmap and fping
 
+
 ## [Lab 3-1: Nmap Scripting Engine](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab3.1-NMAP-NSE)
 
 Covers: Nmap Scripting Engine and Categories
+
+
+## [Lab 3-2: Nessus Setup](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab3.2-Nessus-Setup)
+
+Covers: Nessus Setup and Usage
+
+
+## [Lab 4-1: Password Guessing](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab4.1-Password-Guessing)
+
+Covers: CeWL, rsmangler, Medusa
