@@ -6,7 +6,7 @@
 Covers: theHarvester, Netcraft, metagoofil
 
 
-## [Lab 2-2: Nmap Active Scanning](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab2.2_NMAP_Scans)
+## [Lab 2-2: Nmap Active Scanning](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab2.2-NMAP-Scans/_edit)
 
 Covers: Nmap and fping
 
