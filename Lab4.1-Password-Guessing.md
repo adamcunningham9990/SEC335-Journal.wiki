@@ -1,6 +1,6 @@
-# CEWL
+# CeWL
 
-**A tool used for generating custom word lists from a website**
+**A tool used for generating custom word lists from a website.**
 
 ### Usage
 cewl -w [output] [website]
@@ -27,9 +27,9 @@ This specific example mangles the words in the file Goldstein, making the minimu
 
 ### Tips / Issues
 
-Remember to use the --min and --max flags to set the lengths of the password you want
+Remember to use the --min and --max flags to set the lengths of the password you want.
 
-Use the command wc -l <filename> to check how many lines the mangled output file is. Should be <1500 lines
+Use the command wc -l <filename> to check how many lines the mangled output file is. Should be <1500 lines.
 
 ### Useful Links
 
@@ -37,7 +37,7 @@ Use the command wc -l <filename> to check how many lines the mangled output file
 
 # Medusa
 
-**A tool used for username and password combination guessing through different modules**
+**A tool used for username and password combination guessing through different modules.**
 
 ### Usage
 medusa -h [host] -u/U [username/username list] -p/P [password/password list] -M [module]
