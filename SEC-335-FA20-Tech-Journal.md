@@ -1,7 +1,7 @@
 ### Welcome to Adam Cunningham's Tech Journal for SEC335!
 
 # Labs
-## [Lab 1-2: Passive Recon Tools](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab1.2_Passive_Recon)
+## [Lab 1-2: Passive Recon Tools](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab1.2-Passive-Recon)
 
 Covers: theHarvester, Netcraft, metagoofil
 
