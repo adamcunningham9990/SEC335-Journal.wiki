@@ -16,7 +16,7 @@ Remember you need to cut down this list in order to keep a low number of results
 
 # rsmangler
 
-**A tool used for mangling passwords into different styles (reverse, l33t speak, numbers, exclamation points, etc.)
+**A tool used for mangling passwords into different styles (reverse, l33t speak, numbers, exclamation points, etc.)**
 
 ### Usage
 rsmangler [options] --file [input file] --output [output file]
