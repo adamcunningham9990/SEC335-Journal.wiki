@@ -35,7 +35,7 @@ Use the command wc -l <filename> to check how many lines the mangled output file
 
 [rsmangler Kali Page](https://tools.kali.org/password-attacks/rsmangler)
 
-# Medua
+# Medusa
 
 **A tool used for username and password combination guessing through different modules**
 
