@@ -8,7 +8,7 @@ cewl -w [output] [website]
 example: `cewl -w /home/student/Desktop/list1.txt 192.168.4.243/bios/Dunston.html`
 
 ### Tips / Issues
-Remember you need to cut down this list in order to keep a low number of results!
+Remember you need to cut down this list **manually** in order to keep a low number of results!
 
 ### Useful Links
 [CeWL Kali Page](https://tools.kali.org/password-attacks/cewl)
