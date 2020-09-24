@@ -3,7 +3,7 @@
 **A tool used for generating custom word lists from a website**
 
 ### Usage
-cewl -w <output> <website>
+cewl -w [output] [website]
 
 example: `cewl -w /home/student/Desktop/list1.txt 192.168.4.243/bios/Dunston.html`
 
