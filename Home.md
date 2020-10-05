@@ -24,3 +24,7 @@ Covers: Nessus Setup and Usage
 ## [Lab 4-1: Password Guessing](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab4.1-Password-Guessing)
 
 Covers: CeWL, rsmangler, Medusa
+
+## [Lab 5-1: Metasploit Setup](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab5.1-Metasploit-Setup/_edit)
+
+Covers: Metasploit initialization, searching, and exploiting
