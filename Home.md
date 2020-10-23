@@ -28,3 +28,7 @@ Covers: CeWL, rsmangler, Medusa
 ## [Lab 5-1: Metasploit Setup](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab5.1-Metasploit-Setup/_edit)
 
 Covers: Metasploit initialization, searching, and exploiting
+
+## [Lab 8-1: John the Ripper](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab8.1-John-The-Ripper)
+
+Covers: Unshadow, John the Ripper, and Secure Copy
