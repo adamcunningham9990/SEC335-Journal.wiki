@@ -7,11 +7,11 @@
 
 Unshadow the shadow file so that John can read it:
 
-`unshadow <passwd file> <shadow file> > mypasswd'
+`unshadow <passwd file> <shadow file> > mypasswd`
 
 Then use John to crack the passwords:
 
-'john mypasswd'
+`john mypasswd`
 
 ### Tips / Issues
 
