@@ -32,3 +32,7 @@ Covers: Metasploit initialization, searching, and exploiting
 ## [Lab 8-1: John the Ripper](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab8.1-John-The-Ripper)
 
 Covers: Unshadow, John the Ripper, and Secure Copy
+
+## [Lab 9-1: PHP Shells](https://github.com/adamcunningham9990/SEC335-Journal/wiki/Lab9.1-PHP-Shells)
+
+Covers: PHP Shells and Scripting, URL encoding
